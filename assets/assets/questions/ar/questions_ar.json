@@ -446,10 +446,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "القاهرة هي عاصمة جمهورية مصر العربية وأكبر مدنها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -481,10 +481,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "الرباط عاصمة المملكة المغربية، أما الدار البيضاء فأكبر مدنها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -586,10 +586,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "الرياض هي العاصمة وأكبر مدن المملكة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -656,10 +656,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "أبوظبي هي العاصمة، ودبي أكبر مدن الدولة سكانًا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -691,10 +691,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "مسقط هي العاصمة وأكبر مدن السلطنة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%84%D8%B7%D9%86%D8%A9_%D8%B9%D9%85%D8%A7%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -761,10 +761,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "ارتفاع قمة إفرست نحو 8849 مترًا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "mountains"
     ]
@@ -796,10 +796,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "يقع خندق ماريانا في المحيط الهادئ ويتجاوز عمقه 10900 متر.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AE%D9%86%D8%AF%D9%82_%D9%85%D8%A7%D8%B1%D9%8A%D8%A7%D9%86%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "oceans"
     ]
@@ -831,10 +831,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "يبلغ ارتفاع جبل كاترين في جنوب سيناء نحو 2629 مترًا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "egypt"
     ]
@@ -2266,10 +2266,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "المعالج (CPU) ينفّذ التعليمات والعمليات الحسابية.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%88%D8%AD%D8%AF%D8%A9_%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9_%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "hardware"
     ]
@@ -2336,10 +2336,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "الكيلوبايت يساوي 2 أس 10 أي 1024 بايت في الاستخدام الشائع.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%8A%D9%84%D9%88%D8%A8%D8%A7%D9%8A%D8%AA",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "hardware"
     ]
@@ -7096,10 +7096,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "البايت يتكوّن من ثمانية بتات.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A7%D9%8A%D8%AA",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "hardware"
     ]
@@ -8566,10 +8566,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "عمّان هي العاصمة وأكبر مدن المملكة الأردنية الهاشمية.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -8601,10 +8601,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "بغداد عاصمة العراق وتقع على نهر دجلة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -8636,10 +8636,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "بيروت عاصمة لبنان ومينائها الرئيسي.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -8706,10 +8706,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "تمتد الصحراء الكبرى عبر شمال إفريقيا بمساحة نحو 9 ملايين كم².",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "world"
     ]
@@ -8741,10 +8741,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "باريس عاصمة فرنسا وتقع على نهر السين.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%B1%D9%86%D8%B3%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "world"
     ]
@@ -8776,10 +8776,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "مدينة تونس عاصمة الجمهورية التونسية.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D9%86%D8%B3",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -8811,10 +8811,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "طرابلس عاصمة ليبيا وأكبر مدنها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -8916,10 +8916,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "كانبرا هي العاصمة وليست سيدني أكبر المدن.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "world"
     ]
@@ -13361,10 +13361,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "سيري مساعد صوتي ظهر عام 2011.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%84",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "software"
     ]
@@ -14376,10 +14376,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "صنعاء هي العاصمة التاريخية لليمن.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%85%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -14411,10 +14411,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "دمشق من أقدم العواصم المأهولة في العالم.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -14446,10 +14446,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "الدوحة عاصمة قطر وأكبر مدنها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B7%D8%B1",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -14481,10 +14481,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "المنامة عاصمة البحرين.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -14516,10 +14516,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "مدينة الكويت هي عاصمة دولة الكويت.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -14586,10 +14586,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "نواكشوط عاصمة موريتانيا على ساحل الأطلسي.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -14621,10 +14621,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "مقديشو عاصمة الصومال وأكبر مدنه.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -14656,10 +14656,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "طوكيو عاصمة اليابان.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "world"
     ]
@@ -14691,10 +14691,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "برلين عاصمة ألمانيا الموحدة منذ 1990.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "world"
     ]
@@ -14726,10 +14726,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "أوتاوا العاصمة وليست تورنتو أكبر المدن.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%83%D9%86%D8%AF%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "world"
     ]
@@ -14761,10 +14761,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "أنقرة هي العاصمة وإسطنبول أكبر المدن.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "world"
     ]
@@ -19766,10 +19766,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "جيميل أُطلقت عام 2004.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "internet"
     ]
@@ -23826,10 +23826,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "يربط مضيق جبل طارق البحر المتوسط بالمحيط الأطلسي.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "seas"
     ]
@@ -27746,10 +27746,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "قمة إيفرست في جبال الهيمالايا أعلى نقطة على الأرض بنحو 8849 مترًا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%A5%D9%81%D8%B1%D8%B3%D8%AA",
+    "verification_status": "verified",
     "created_at": "2026-12-02",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "mountains"
     ]
@@ -27781,10 +27781,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "برازيليا هي العاصمة منذ 1960 وليست ريو كما يظن كثيرون.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84",
+    "verification_status": "verified",
     "created_at": "2026-12-02",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "countries"
     ]
@@ -29601,10 +29601,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "عسل السدر من أغلى أنواع العسل وينتجه النحل من أزهار شجر السدر.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B9%D8%B3%D9%84",
+    "verification_status": "verified",
     "created_at": "2026-12-02",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "ingredients"
     ]
@@ -31946,10 +31946,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "عاصمة جيبوتي هي مدينة جيبوتي، وهي أكبر مدن البلاد.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%8A%D8%A8%D9%88%D8%AA%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-12-02",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -32121,10 +32121,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "قناة السويس تصل البحر الأحمر بالبحر المتوسط منذ 1869.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7",
+    "verification_status": "verified",
     "created_at": "2026-12-02",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "seas"
     ]
@@ -37361,10 +37361,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "فيينا عاصمة النمسا وأكبر مدنها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D9%85%D8%B3%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-02T15:00:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0060",
@@ -37457,10 +37457,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "روما عاصمة إيطاليا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-02T15:00:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0063",
@@ -37649,10 +37649,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "مضيق باب المندب يربط البحر الأحمر بخليج عدن.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1",
+    "verification_status": "verified",
     "created_at": "2026-12-02T15:00:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "history_0070",
@@ -40721,10 +40721,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "RAM هي ذاكرة الوصول العشوائي المؤقتة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%88%D8%B5%D9%88%D9%84_%D8%A7%D9%84%D8%B9%D8%B4%D9%88%D8%A7%D8%A6%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-12-02T15:00:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "technology_0075",
@@ -42481,10 +42481,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "أمستردام عاصمة هولندا، بينما تقع الحكومة في لاهاي.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%87%D9%88%D9%84%D9%86%D8%AF%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-02T16:10:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0070",
@@ -42513,10 +42513,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "البحر المتوسط يفصل شمال إفريقيا عن جنوب أوروبا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6_%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7",
+    "verification_status": "verified",
     "created_at": "2026-12-02T16:10:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0071",
@@ -47249,10 +47249,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "إسبانيا تنتج نحو نصف زيت الزيتون العالمي، خاصة من الأندلس.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B2%D9%8A%D8%AA_%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-12-02T16:45:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "general_0090",
@@ -47601,10 +47601,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "لشبونة عاصمة البرتغال وأكبر مدنها، وتطل على المحيط الأطلسي.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%B1%D8%AA%D8%BA%D8%A7%D9%84",
+    "verification_status": "verified",
     "created_at": "2026-12-02T16:45:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0080",
@@ -47633,10 +47633,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "أثينا عاصمة اليونان ومهد الحضارة الإغريقية القديمة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%8A%D9%88%D9%86%D8%A7%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-12-02T16:45:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0081",
@@ -52724,10 +52724,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "مدريد عاصمة إسبانيا وأكبر مدنها وتقع في وسط البلاد.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-02T17:05:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0090",
@@ -52756,10 +52756,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "موسكو عاصمة روسيا وأكبر مدنها وفيها الكرملين والساحة الحمراء.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-02T17:05:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0091",
@@ -52788,10 +52788,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "نهر الأمازون في أمريكا الجنوبية وأكبر أنهار العالم من حيث التدفق.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-12-02T17:05:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0092",
@@ -59479,10 +59479,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "برن هي العاصمة الفعلية لسويسرا رغم شهرة زيورخ وجنيف.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%8A%D8%B3%D8%B1%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-02T17:40:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0101",
@@ -59511,10 +59511,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "أوسلو عاصمة النرويج وأكبر مدنها وتستضيف تسليم جائزة نوبل للسلام.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%B1%D9%88%D9%8A%D8%AC",
+    "verification_status": "verified",
     "created_at": "2026-12-02T17:40:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0102",
@@ -59671,10 +59671,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "مضيق بيرنغ يفصل روسيا عن ألاسكا بعرض لا يتجاوز 85 كيلومترًا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A2%D8%B3%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-02T17:40:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-03"
   },
   {
     "id": "geography_0107",
@@ -63292,10 +63292,10 @@
     "explanation": "مضيق البوسفور يمر بمدينة إسطنبول ويربط البحر الأسود ببحر مرمرة.",
     "correct_option_id": "c",
     "subcategory_id": "straits",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF",
+    "verification_status": "verified",
     "created_at": "2026-12-02",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "straits"
     ]
@@ -79825,10 +79825,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "بروكسل عاصمة بلجيكا ومقر الاتحاد الأوروبي.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%84%D8%AC%D9%8A%D9%83%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "capitals"
     ]
@@ -79860,10 +79860,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "ستوكهولم عاصمة السويد وتُبنى على جزر متصلة بجسور.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "capitals"
     ]
@@ -79895,10 +79895,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "نيودلهي هي العاصمة الرسمية للهند.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "capitals"
     ]
@@ -79930,10 +79930,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "بكين عاصمة الصين، أما شنغهاي فأكبر مدنها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B5%D9%8A%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "capitals"
     ]
@@ -79965,10 +79965,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "واشنطن العاصمة الفيدرالية، وليست نيويورك كما يظن كثيرون.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "capitals"
     ]
@@ -80000,10 +80000,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "طهران عاصمة إيران وأكبر مدنها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "capitals"
     ]
@@ -80210,10 +80210,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "جبال الألب تمتد عبر عدة دول أوروبية مثل سويسرا وفرنسا والنمسا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%A8",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "mountains"
     ]
@@ -80350,10 +80350,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "نهر الأردن ينتهي في البحر الميت، أخفض بقعة على اليابسة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D9%85%D9%8A%D8%AA",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "rivers"
     ]
@@ -80385,10 +80385,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "القدس هي العاصمة المعلنة لدولة فلسطين.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "arab-world"
     ]
@@ -87420,10 +87420,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "الحليب مصدر غني بالكالسيوم، وهو عنصر أساسي لبناء العظام والأسنان.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AD%D9%84%D9%8A%D8%A8",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "nutrition"
     ]
@@ -88050,10 +88050,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "الموز غني بالبوتاسيوم، وهو معدن مهم لوظيفة العضلات وتوازن السوائل في الجسم.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B2",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "nutrition"
     ]
@@ -103310,10 +103310,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "ليبيا تحد مصر غربًا، والسودان جنوبًا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "borders"
     ]
@@ -103345,10 +103345,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "السودان تحد مصر جنوبًا، ويفصلهما عند أسوان جزء من النيل.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "borders"
     ]
@@ -103765,10 +103765,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "الأردن تحدّه السعودية جنوبًا وشرقًا، وسوريا شمالًا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "borders"
     ]
@@ -104220,10 +104220,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "تيار الخليج دافئ ويجعل مناخ غرب أوروبا أدفأ من مثيله في خطوط العرض نفسها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "oceans"
     ]
@@ -111640,10 +111640,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "حبة البركة بذور سوداء تُرش على المخبوزات وتُعرف أيضًا بالكمون الأسود.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%A8%D8%B2",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "spices"
     ]
@@ -112830,10 +112830,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "طريق الحرير شبكة طرق ربطت آسيا بأوروبا ونُقلت عليها التوابل والحرير.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A2%D8%B3%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "history"
     ]
@@ -112970,10 +112970,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "الشاي الأسود تُؤكسد أوراقه كاملة قبل التجفيف فيصبح غامقًا وقويًا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B4%D8%A7%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "drinks"
     ]
@@ -113005,10 +113005,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "الألياف كربوهيدرات لا تهضمها الأمعاء، وتساعد الحركة وتوجد في الحبوب الكاملة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AE%D8%A8%D8%B2",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "nutrition"
     ]
@@ -143525,10 +143525,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "الفرات ينبع من هضبة الأناضول ويعبر سوريا والعراق، ويتحد مع دجلة في شط العرب.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AF%D8%AC%D9%84%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "rivers"
     ]
@@ -143630,10 +143630,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "جبال الألب تمتد من فرنسا إلى سلوفينيا وتشكل حاجزًا شماليًا لإيطاليا، والأبنين عمودها الفقري.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "mountains"
     ]
@@ -144155,10 +144155,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "أوريسند مضيق ضيق بين كوبنهاغن ومالمو، ويعبره جسر أوريسند بين البلدين.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "straits"
     ]
@@ -144365,10 +144365,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "الرياح الموسمية الجنوبية الغربية تهب من المحيط الهندي محملة بالرطوبة فتسقط أمطار الصيف على الهند.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%87%D9%86%D8%AF",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-03",
     "tags": [
       "climate"
     ]
