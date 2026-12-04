@@ -2126,10 +2126,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "WWW اختصار World Wide Web، وهي خدمة تعمل فوق الإنترنت.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9_%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA%D9%8A%D8%A9_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "internet"
     ]
@@ -2161,10 +2161,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "الفأرة جهاز إدخال يحرّك المؤشر على الشاشة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%81%D8%A3%D8%B1%D8%A9_%D8%AD%D8%A7%D8%B3%D9%88%D8%A8",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "hardware"
     ]
@@ -2301,10 +2301,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "أندرويد نظام تشغيل مفتوح المصدر من جوجل.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF_%28%D9%86%D8%B8%D8%A7%D9%85_%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%29",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "software"
     ]
@@ -2476,10 +2476,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "اقترح تيم بيرنرز لي الويب عام 1989 أثناء عمله في سيرن.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%8A%D9%85_%D8%A8%D9%8A%D8%B1%D9%86%D8%B1%D8%B2%D9%84%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "history"
     ]
@@ -3680,7 +3680,7 @@
     "subcategory_id": "poetry",
     "difficulty": "medium",
     "language": "ar",
-    "question": "من صاحب ديوان «الأطلال»؟",
+    "question": "من صاحب قصيدة «الأطلال»؟",
     "options": [
       {
         "id": "a",
@@ -3701,10 +3701,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "قصيدة «الأطلال» لإبراهيم ناجي غنّتها أم كلثوم.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B5%D9%8A%D8%AF%D8%A9_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%A7%D9%84",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "poetry"
     ]
@@ -7131,10 +7131,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "كروم متصفح ويب من جوجل.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D8%AC%D9%84_%D9%83%D8%B1%D9%88%D9%85",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "software"
     ]
@@ -7201,10 +7201,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "الطابعة جهاز إخراج يطبع النصوص والصور على الورق.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D8%A8%D8%B9%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "hardware"
     ]
@@ -7271,10 +7271,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "لوحة المفاتيح تُدخل الحروف والأوامر إلى الحاسوب.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%84%D9%88%D8%AD%D8%A9_%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD_%D8%AD%D8%A7%D8%B3%D9%88%D8%A8",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "hardware"
     ]
@@ -7306,10 +7306,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "CSS لغة أنماط تتحكم في مظهر عناصر HTML.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D8%A7%D9%82_%D8%A7%D9%84%D8%A3%D9%86%D9%85%D8%A7%D8%B7_%D8%A7%D9%84%D9%85%D8%AA%D8%AA%D8%A7%D9%84%D9%8A%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "software"
     ]
@@ -7341,10 +7341,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "USB معيار لتوصيل الأجهزة ونقل البيانات والطاقة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D9%89_%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D8%B3%D9%84%D9%8A_%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%85_3.0",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "hardware"
     ]
@@ -7411,10 +7411,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "القرص الصلب يحتفظ بالبيانات حتى بعد إطفاء الجهاز بخلاف الذاكرة العشوائية.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%82%D8%B1%D8%B5_%D8%B5%D9%84%D8%A8",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "hardware"
     ]
@@ -7446,10 +7446,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "أسس بيل غيتس وبول ألين مايكروسوفت في ألبوكيركي عام 1975.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D9%84_%D8%BA%D9%8A%D8%AA%D8%B3",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "history"
     ]
@@ -12766,10 +12766,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "كتب محمود درويش القصيدة عام 1964.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B3%D8%AC%D9%84_%D8%A3%D9%86%D8%A7_%D8%B9%D8%B1%D8%A8%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "poetry"
     ]
@@ -13221,10 +13221,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "مايكروسوفت وورد برنامج لكتابة المستندات.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA_%D9%88%D9%88%D8%B1%D8%AF",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "software"
     ]
@@ -13396,10 +13396,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "أعلنت آبل لغة سويفت عام 2014.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B3%D9%88%D9%8A%D9%81%D8%AA_%28%D9%84%D8%BA%D8%A9_%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%29",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "software"
     ]
@@ -13431,10 +13431,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "AI يعني Artificial Intelligence.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "software"
     ]
@@ -19801,10 +19801,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "إكسل برنامج جداول وحسابات.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA_%D8%A5%D9%83%D8%B3%D9%84",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "software"
     ]
@@ -19871,10 +19871,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "iOS نظام آيفون.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A2%D9%8A_%D8%A3%D9%88_%D8%A5%D8%B3",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "software"
     ]
@@ -19906,10 +19906,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "QR رمز استجابة سريعة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%85%D8%B2_%D8%A7%D8%B3%D8%AA%D8%AC%D8%A7%D8%A8%D8%A9_%D8%B3%D8%B1%D9%8A%D8%B9%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-11-26",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "internet"
     ]
@@ -53460,10 +53460,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "الروائي الروماني قسطنطين غورغيو كتب «الساعة الخامسة والعشرون» عن مآسي الحرب العالمية الثانية.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%A9_%D9%88%D8%A7%D9%84%D8%B9%D8%B4%D8%B1%D9%88%D9%86_%28%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%29",
+    "verification_status": "verified",
     "created_at": "2026-12-02T17:05:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-04"
   },
   {
     "id": "literature_0104",
@@ -53556,10 +53556,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "«ذات» من أشهر روايات صنع الله إبراهيم وتتبع حياة امرأة مصرية عبر عقود.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B0%D8%A7%D8%AA_%28%D8%B1%D9%88%D8%A7%D9%8A%D8%A9%29",
+    "verification_status": "verified",
     "created_at": "2026-12-02T17:05:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-04"
   },
   {
     "id": "literature_0107",
@@ -61175,10 +61175,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "تولستوي كتب «الحرب والسلم» الملحمة الروسية عن الغزو النابليوني لروسيا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B1%D8%A8_%D9%88%D8%A7%D9%84%D8%B3%D9%84%D9%85",
+    "verification_status": "verified",
     "created_at": "2026-12-02T17:40:00Z",
-    "last_reviewed_at": null
+    "last_reviewed_at": "2026-12-04"
   },
   {
     "id": "literature_0115",
@@ -126971,10 +126971,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "الجلوكاجون يحفز تحرير الجلوكوز من الكبد لرفع سكر الدم.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%BA%D9%84%D9%88%D9%83%D8%A7%D8%BA%D9%88%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "body"
     ]
@@ -127006,10 +127006,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "المخيخ ينسق الحركة ويحفظ التوازن.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%AE%D9%8A%D8%AE",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "body"
     ]
@@ -127041,10 +127041,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "الجهاز العصبي الذاتي ينظم الأعضاء دون تدخل واعٍ.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%A7%D8%B2_%D8%B9%D8%B5%D8%A8%D9%8A_%D8%B0%D8%A7%D8%AA%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "body"
     ]
@@ -130576,10 +130576,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "التسارع تغير السرعة في وحدة الزمن، فتكون وحدته مترًا لكل ثانية كل ثانية.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B3%D8%A7%D8%B1%D8%B9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "physics"
     ]
@@ -130646,10 +130646,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "الصوت موجة ميكانيكية تحتاج جزيئات لتهتز، والفضاء شبه خالٍ منها فيصمت.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B5%D9%88%D8%AA",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "physics"
     ]
@@ -130891,10 +130891,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "الضوء يصطدم بجدار الليف بزاوية أكبر من الزاوية الحرجة فينعكس كليًا ويستمر داخله.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%86%D8%B9%D9%83%D8%A7%D8%B3_%D8%AA%D8%A7%D9%85",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "physics"
     ]
@@ -130926,10 +130926,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "الرنين يضخم الاهتزاز حين يتطابق تردد المؤثر مع التردد الطبيعي للجسم، كما في كسر كأس بالصوت.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B1%D9%86%D9%8A%D9%86_%28%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1%29",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "physics"
     ]
@@ -131031,10 +131031,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "ورق الترشيح يمرر الماء ويحجز حبيبات الرمل الصلبة غير الذائبة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B1%D8%B4%D9%8A%D8%AD",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "chemistry"
     ]
@@ -131066,10 +131066,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "فلزات المجموعة الأولى لها إلكترون تكافؤ واحد فتشتد نشاطها مع الماء.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%81%D9%84%D8%B2_%D9%82%D9%84%D9%88%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "chemistry"
     ]
@@ -131101,10 +131101,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "الغازات النبيلة مكتملة الغلاف الخارجي فلا تحتاج إلى التفاعل مع غيرها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%BA%D8%A7%D8%B2_%D9%86%D8%A8%D9%8A%D9%84",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "chemistry"
     ]
@@ -131136,10 +131136,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "الإلكترونات الحرة تتحرك بين الأيونات الموجبة فتفسر توصيل الفلز للكهرباء وقابليته للطرق.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9_%D9%81%D9%84%D8%B2%D9%8A%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "chemistry"
     ]
@@ -131346,10 +131346,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "الأمعاء الدقيقة طويلة وذات زغابات دقيقة تزيد مساحة الامتصاص إلى أمتار مربعة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%85%D8%B9%D8%A7%D8%A1_%D8%AF%D9%82%D9%8A%D9%82%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "body"
     ]
@@ -131696,10 +131696,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "التناضح حركة الماء من المخفف إلى المكثف عبر غشاء يسمح بالماء وحده، وهو ما يحفظ حجم الخلية.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%86%D8%A7%D8%B6%D8%AD",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "biology"
     ]
@@ -131731,10 +131731,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "جهاز غولجي يعدّل البروتينات ويعبئها في حويصلات تتجه إلى داخل الخلية أو خارجها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AC%D9%87%D8%A7%D8%B2_%D8%BA%D9%88%D9%84%D8%AC%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "biology"
     ]
@@ -131906,10 +131906,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "الشهاب أثر احتراق نيزك صغير بسرعة عالية، وإن وصل منه شيء إلى الأرض سُمي نيزكًا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B4%D9%87%D8%A7%D8%A8",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "space"
     ]
@@ -132011,10 +132011,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "يُحدد هذا النطاق بمسافة لا تكون فيها الحرارة شديدة ولا متجمدة، وهو أساس البحث عن حياة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%86%D8%B7%D8%A7%D9%82_%D8%B5%D8%A7%D9%84%D8%AD_%D9%84%D9%84%D8%AD%D9%8A%D8%A7%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "space"
     ]
@@ -132116,10 +132116,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "الحرارة والضغط يعيدان ترتيب معادن الصخر، فيتحول الحجر الجيري إلى رخام والطين إلى إردواز.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B5%D8%AE%D8%B1_%D9%85%D8%AA%D8%AD%D9%88%D9%84",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "earth"
     ]
@@ -132186,10 +132186,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "ابن النفيس في القرن الثالث عشر وصف مرور الدم من القلب إلى الرئتين وعودته، خلافًا لرأي جالينوس.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%86%D9%81%D9%8A%D8%B3",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "arab-scientists"
     ]
@@ -158716,10 +158716,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "التوصيل انتقال الحرارة داخل المادة أو بين جسمين متلامسين بانتقال الطاقة بين الجزيئات، ويكون سريعًا في المعادن.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%88%D8%B5%D9%8A%D9%84_%D8%AD%D8%B1%D8%A7%D8%B1%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "physics"
     ]
@@ -158821,10 +158821,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "الفولاذ سبيكة حديد وكربون بنسبة قليلة من الكربون، وتزيد صلابته على الحديد النقي.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%81%D9%88%D9%84%D8%A7%D8%B0",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "chemistry"
     ]
@@ -158926,10 +158926,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "عمر النصف خاصية لكل نظير مشع، ويُستخدم في التأريخ الإشعاعي والطب.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1_%D8%A7%D9%84%D9%86%D8%B5%D9%81",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "physics"
     ]
@@ -159066,10 +159066,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "الأكسدة فقدان إلكترونات وارتفاع في عدد التأكسد، وتقابلها عملية الاختزال التي تكسب إلكترونات.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%83%D8%B3%D8%AF%D8%A9_%28%D9%83%D9%8A%D9%85%D9%8A%D8%A7%D8%A1%29",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "chemistry"
     ]
@@ -159101,10 +159101,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "ينص مبدأ برنولي على أن ضغط المائع يقل حيث تزيد سرعته، وهو ما يفسر قوة الرفع على جنح الطائرات.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D8%AF%D8%A3_%D8%A8%D8%B1%D9%86%D9%88%D9%84%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "physics"
     ]
@@ -159206,10 +159206,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "التقطير التجزيئي يفصل مكونات النفط بحسب درجة غليان كل منها في برج تقطير.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%82%D8%B7%D9%8A%D8%B1_%D8%A8%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "chemistry"
     ]
@@ -159276,10 +159276,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "الميلانين صبغة تنتجها خلايا خاصة وتحمي الجلد من الأشعة فوق البنفسجية، ويزيد إنتاجها بالتعرض للشمس.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D9%84%D8%A7%D9%86%D9%8A%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "body"
     ]
@@ -159416,10 +159416,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "البركان فتحة تصل باطن الأرض بالسطح، تخرج منها الصهارة فتصبح حممًا عند وصولها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%83%D8%A7%D9%86",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "geology"
     ]
@@ -159451,10 +159451,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "البوليمر جزيء كبير ينتج من ارتباط وحدات متكررة تسمى مونومرات، ومنه البلاستيك والبروتينات.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A8%D9%84%D9%85%D8%B1",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "chemistry"
     ]
@@ -159626,10 +159626,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "عسر الماء ينتج عن أملاح الكالسيوم والمغنيسيوم، فيقلل رغوة الصابون ويترك ترسبات في الأجهزة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%A1_%D8%B9%D8%B3%D8%B1",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "chemistry"
     ]
@@ -159661,10 +159661,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "الخلايا الجذعية غير متخصصة، ويمكنها الانقسام والتحول إلى خلايا متخصصة، ويُبحث استخدامها في علاج الأنسجة التالفة.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%AC%D8%B0%D8%B9%D9%8A%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "biology"
     ]
@@ -159766,10 +159766,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "يميل محور أورانوس نحو 98 درجة، فيدور الكوكب على جانبه وتستمر كل سنة عليه 84 سنة أرضية.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D9%88%D8%B1%D8%A7%D9%86%D9%88%D8%B3",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "space"
     ]
@@ -159801,10 +159801,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "المحيط الهادي أكبر المحيطات ويغطي نحو ثلث سطح الأرض، ويضم أعمق نقطة معروفة في خندق ماريانا.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D9%87%D8%A7%D8%AF%D8%A6",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "earth"
     ]
@@ -159906,10 +159906,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "المولد يدير ملفًا داخل مجال مغناطيسي بفعل توربين الماء، فيتولد تيار كهربائي بالحث.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D9%84%D8%AF_%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "physics"
     ]
@@ -159941,10 +159941,10 @@
     ],
     "correct_option_id": "d",
     "explanation": "الألواح الشمسية من خلايا سيليكون تحوّل الفوتونات إلى تيار كهربائي بالظاهرة الكهروضوئية.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AE%D9%84%D9%8A%D8%A9_%D8%B4%D9%85%D8%B3%D9%8A%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "physics"
     ]
@@ -160046,10 +160046,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "تتحرك الصفائح التكتونية بضعة سنتيمترات سنويًا فوق الوشاح، وتتركز الزلازل والبراكين عند حدودها.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AA%D9%83%D8%AA%D9%88%D9%86%D9%8A%D8%A7%D8%AA",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "geology"
     ]
@@ -160081,10 +160081,10 @@
     ],
     "correct_option_id": "c",
     "explanation": "التعرية تنقل فتات الصخور بعد تجويتها، وتشكّل الوديان والدلتات وتغير معالم السطح بمرور الزمن.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B9%D8%B1%D9%8A%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "geology"
     ]
@@ -160116,10 +160116,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "تُستغل حرارة باطن الأرض في محطات جيوحرارية لتسخين الماء وتحويله إلى بخار يدير التوربينات.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%B7%D8%A7%D9%82%D8%A9_%D8%AD%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9_%D8%AC%D9%88%D9%81%D9%8A%D8%A9",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "energy"
     ]
@@ -160151,10 +160151,10 @@
     ],
     "correct_option_id": "b",
     "explanation": "الرازي طبيب وكيميائي فارسي من القرن العاشر، وكتابه «الحاوي في الطب» موسوعة طبية ترجمت إلى اللاتينية.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A8%D9%83%D8%B1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B2%D9%8A",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "arab-scientists"
     ]
@@ -160221,10 +160221,10 @@
     ],
     "correct_option_id": "a",
     "explanation": "ابن الهيثم درس انعكاس الضوء وانكساره في كتاب «المناظر»، ويُعد مؤسس علم البصريات التجريبي.",
-    "source": "قيد التحقق من المصدر",
-    "verification_status": "unverified",
+    "source": "https://ar.wikipedia.org/wiki/%D8%A7%D8%A8%D9%86_%D8%A7%D9%84%D9%87%D9%8A%D8%AB%D9%85",
+    "verification_status": "verified",
     "created_at": "2026-12-03",
-    "last_reviewed_at": null,
+    "last_reviewed_at": "2026-12-04",
     "tags": [
       "arab-scientists"
     ]
